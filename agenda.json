@@ -1,20 +1,7 @@
 {
- "atualizadoEm": "2026-11-09T09:35:24Z",
+ "atualizadoEm": "2026-11-16T09:35:15Z",
  "escopo": "Vasco e Flamengo. Só jogos confirmados por 2+ fontes; Brasileirão até a 38ª rodada (02/12). Sem mata-mata em andamento (Vasco eliminado da Copa do Brasil; Flamengo da Libertadores). Campeonato Carioca 2027 ainda sem datas confirmadas.",
  "jogos": [
-  {
-   "mandante": "Chapecoense",
-   "visitante": "Vasco",
-   "data": "2026-11-14",
-   "hora": "20:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "21ª rodada",
-   "estadio": "Arena Condá",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.lance.com.br/vasco/cbf-define-data-de-jogo-atrasado-do-vasco-no-brasileirao.html",
-   "observacao": "Jogo atrasado; Lance, Diário do Rio, NetVasco"
-  },
   {
    "mandante": "Flamengo",
    "visitante": "Athletico-PR",
