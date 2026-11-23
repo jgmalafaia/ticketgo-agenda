@@ -1,59 +1,7 @@
 {
- "atualizadoEm": "2026-11-16T09:35:15Z",
- "escopo": "Vasco e Flamengo. Só jogos confirmados por 2+ fontes; Brasileirão até a 38ª rodada (02/12). Sem mata-mata em andamento (Vasco eliminado da Copa do Brasil; Flamengo da Libertadores). Campeonato Carioca 2027 ainda sem datas confirmadas.",
+ "atualizadoEm": "2026-11-23T09:40:00Z",
+ "escopo": "Vasco e Flamengo. Só jogos confirmados por 2+ fontes; Brasileirão rodadas 37 (29/11) e 38 (02/12), últimas da temporada. Sem mata-mata em andamento (Vasco eliminado da Copa do Brasil; Flamengo da Libertadores). Campeonato Carioca 2027 e demais competições de 2027 ainda sem datas confirmadas.",
  "jogos": [
-  {
-   "mandante": "Flamengo",
-   "visitante": "Athletico-PR",
-   "data": "2026-11-18",
-   "hora": "20:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "35ª rodada",
-   "estadio": "Maracanã",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.netvasco.com.br/n/395385/cbf-divulga-tabela-detalhada-das-rodadas-35-e-36-do-brasileiro",
-   "observacao": "CBF detalhou rodadas 35 e 36 (NetVasco, A Crítica, Diário do Rio)"
-  },
-  {
-   "mandante": "Vasco",
-   "visitante": "Internacional",
-   "data": "2026-11-19",
-   "hora": "19:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "35ª rodada",
-   "estadio": "São Januário",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.netvasco.com.br/n/395385/cbf-divulga-tabela-detalhada-das-rodadas-35-e-36-do-brasileiro",
-   "observacao": "CBF detalhou rodadas 35 e 36 (NetVasco, A Crítica, FutVasco)"
-  },
-  {
-   "mandante": "Palmeiras",
-   "visitante": "Flamengo",
-   "data": "2026-11-21",
-   "hora": "16:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "36ª rodada",
-   "estadio": "Nubank Parque",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.dgabc.com.br/Noticia/4365991/cbf-define-data-e-horario-de-duelo-entre-palmeiras-e-flamengo-no-brasileirao",
-   "observacao": "DGABC, A Crítica, NetVasco, Diário do Rio"
-  },
-  {
-   "mandante": "RB Bragantino",
-   "visitante": "Vasco",
-   "data": "2026-11-22",
-   "hora": "19:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "36ª rodada",
-   "estadio": "Estádio Cícero de Souza Marques",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.netvasco.com.br/n/395385/cbf-divulga-tabela-detalhada-das-rodadas-35-e-36-do-brasileiro",
-   "observacao": "NetVasco, A Crítica, FutVasco"
-  },
   {
    "mandante": "Coritiba",
    "visitante": "Flamengo",
@@ -65,7 +13,7 @@
    "status": "ok",
    "confianca": "alta",
    "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará)"
+   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
   },
   {
    "mandante": "Atlético-MG",
@@ -78,7 +26,7 @@
    "status": "ok",
    "confianca": "alta",
    "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará)"
+   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
   },
   {
    "mandante": "Flamengo",
@@ -91,7 +39,7 @@
    "status": "ok",
    "confianca": "alta",
    "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará)"
+   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
   },
   {
    "mandante": "Vasco",
@@ -104,7 +52,7 @@
    "status": "ok",
    "confianca": "alta",
    "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará)"
+   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
   }
  ]
 }
