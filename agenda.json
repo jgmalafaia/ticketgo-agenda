@@ -1,33 +1,7 @@
 {
- "atualizadoEm": "2026-11-23T09:40:00Z",
- "escopo": "Vasco e Flamengo. Só jogos confirmados por 2+ fontes; Brasileirão rodadas 37 (29/11) e 38 (02/12), últimas da temporada. Sem mata-mata em andamento (Vasco eliminado da Copa do Brasil; Flamengo da Libertadores). Campeonato Carioca 2027 e demais competições de 2027 ainda sem datas confirmadas.",
+ "atualizadoEm": "2026-11-30T09:36:14Z",
+ "escopo": "Vasco e Flamengo. Só jogos confirmados por 2+ fontes; Brasileirão 38ª rodada (02/12), última da temporada. Sem mata-mata em andamento. Campeonato Carioca 2027 começa em 13/01 (Flamengo x Boavista e Vasco x Madureira, ambos mandantes), mas data/hora/estádio de cada jogo ainda não divulgados. Supercopa Rei (24/01/2027, Flamengo campeão brasileiro) com adversário e sede indefinidos até a final da Copa do Brasil (06/12). Brasileirão 2027 começa em 27/01, sem tabela detalhada.",
  "jogos": [
-  {
-   "mandante": "Coritiba",
-   "visitante": "Flamengo",
-   "data": "2026-11-29",
-   "hora": "16:00",
-   "competicao": "Brasileirão Série A",
-   "fase": "37ª rodada",
-   "estadio": "Couto Pereira",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
-  },
-  {
-   "mandante": "Atlético-MG",
-   "visitante": "Vasco",
-   "data": "2026-11-29",
-   "hora": "19:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "37ª rodada",
-   "estadio": "Arena MRV",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
-  },
   {
    "mandante": "Flamengo",
    "visitante": "Chapecoense",
