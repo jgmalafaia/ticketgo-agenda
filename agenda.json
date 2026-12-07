@@ -1,32 +1,19 @@
 {
- "atualizadoEm": "2026-11-30T09:36:14Z",
- "escopo": "Vasco e Flamengo. Só jogos confirmados por 2+ fontes; Brasileirão 38ª rodada (02/12), última da temporada. Sem mata-mata em andamento. Campeonato Carioca 2027 começa em 13/01 (Flamengo x Boavista e Vasco x Madureira, ambos mandantes), mas data/hora/estádio de cada jogo ainda não divulgados. Supercopa Rei (24/01/2027, Flamengo campeão brasileiro) com adversário e sede indefinidos até a final da Copa do Brasil (06/12). Brasileirão 2027 começa em 27/01, sem tabela detalhada.",
+ "atualizadoEm": "2026-12-07T09:35:43Z",
+ "escopo": "Vasco e Flamengo, próximos 75 dias (até ~20/02/2027). Só jogos confirmados por 2+ fontes. Temporada 2026 encerrada. Campeonato Carioca 2027 tem ordem de jogos divulgada (1ª rodada 13 ou 14/01), mas a Ferj ainda não definiu dia exato, horário e vários estádios — fora até ser detalhado. Brasileirão 2027 começa em 27/01, sem tabela detalhada. Libertadores 2027 fase preliminar a partir de 03/02 e Sul-Americana (Vasco classificado) a partir de 03/03, sem confrontos definidos.",
  "jogos": [
   {
    "mandante": "Flamengo",
-   "visitante": "Chapecoense",
-   "data": "2026-12-02",
-   "hora": "21:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "38ª rodada",
-   "estadio": "Maracanã",
+   "visitante": "Palmeiras",
+   "data": "2027-01-24",
+   "hora": "",
+   "competicao": "Supercopa do Brasil",
+   "fase": "Final",
+   "estadio": "A definir",
    "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
-  },
-  {
-   "mandante": "Vasco",
-   "visitante": "Vitória",
-   "data": "2026-12-02",
-   "hora": "21:30",
-   "competicao": "Brasileirão Série A",
-   "fase": "38ª rodada",
-   "estadio": "São Januário",
-   "status": "ok",
-   "confianca": "alta",
-   "fonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao-veja/",
-   "observacao": "CBF detalhou rodadas 37 e 38 (CNN Brasil, Gazeta Esportiva, Diário do Pará); reconfirmado em Diário do Rio (07/11) e agenda do Lance"
+   "confianca": "media",
+   "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa-masculino/a/supercopa-rei-2027-esta-definida-flamengo-x-palmeiras",
+   "observacao": "Confronto definido pela CBF (06/12); data 24/01 no calendário oficial CBF 2027 (Revista Oeste, Espaço do Povo). Horário não divulgado; Mané Garrincha (Brasília) encaminhado, mas não oficializado."
   }
  ]
 }
